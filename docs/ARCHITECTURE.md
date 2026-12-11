@@ -1,6 +1,7 @@
-# Proposed architecture and API sketches — NG0
+# Architecture and API sketches — NG0 design with NG2 CPU implementation
 
-Design only; signatures below are illustrative and are not implemented or ABI
+NG2 implements the CPU target and CLI; see [actual CPU API](CPU_API.md).
+The remaining runtime/frontend signatures below are illustrative design, not ABI
 commitments. One algorithm implementation serves direct WebGPU users and validated
 engine graphics adapters. No DwarfEngine headers/types belong in these interfaces.
 
@@ -13,7 +14,8 @@ engine graphics adapters. No DwarfEngine headers/types belong in these interface
 | nanite_webgpu::webgpu | Direct native adapter with caller-owned device/queue/encoders | One selected matched WebGPU backend/header set |
 | Optional example/tool targets | CLI, standalone window, loaders and material demonstration | Explicit optional dependencies, never transitive core requirements |
 
-Exact target split is verified during NG2/NG3; NG0 creates no fake targets. A
+NG2 exports only the actual `nanite_webgpu::cpu` target. Runtime/frontend targets
+and the runtime-only/cooker split remain NG3 work. A
 runtime-only consumer must not need the cooker/partitioner at runtime. Installation
 exports headers/CMake targets/notices; it does not fetch a backend on import.
 

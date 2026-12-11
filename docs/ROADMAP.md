@@ -1,6 +1,11 @@
 # Delivery sequence and feature disposition
 
-NG0 is a licensing/design scaffold. There is no implemented library yet. The
+NG0 design/scaffolding is complete. NG2 now implements the independent CPU target,
+CLI and tests. NG2 is verified within Linux x86_64/GCC15.2 CPU scope after the
+user complete eight-library/three-integration regression, with zero failures/skips
+and matching source/binary identities. The initial include-audit false positive
+was repaired without changing library algorithms or weakening numerical checks.
+GPU/runtime/frontend extraction (NG3+) remains unstarted. The
 consumer orchestration roadmap lives in the DwarfEngine repository at
 `docs/systems/virtualized_geometry/NANITE_CPP_AND_VG_PLUGIN_IMPLEMENTATION_ROADMAP.md`.
 This project remains independently buildable and its architecture must not require

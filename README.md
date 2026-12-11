@@ -4,9 +4,23 @@ An independent MIT C++20 virtualized-geometry library under development, inspire
 by [Scthe/nanite-webgpu](https://github.com/Scthe/nanite-webgpu) and informed by
 the expanded native implementation developed in DwarfEngine.
 
-**Current status: NG0 architecture and licensing scaffold only. No library,
-renderer, executable, published package or backend support is implemented here.**
-There is deliberately no placeholder library target claiming to render geometry.
+**Current status: NG2 CPU-library phase verified on Linux x86_64/GCC15.2.
+Full regression suite passes eight library and three integration checks, with
+matching source/binary identities. GPU rendering/runtime extraction is unstarted.**
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+cmake --build build --parallel 4
+# Full regression execution is reserved for the user:
+ctest --test-dir build --output-on-failure
+cmake --install build --prefix /your/prefix
+```
+
+Offline build: pinned private meshoptimizer sources are included with their MIT
+notice; no backend, parser, network fetch or engine checkout is required.
+Installed consumers use `find_package(nanite_webgpu CONFIG REQUIRED)` and
+`target_link_libraries(game PRIVATE nanite_webgpu::cpu)`.
+See [CPU API and limits](docs/CPU_API.md).
 
 The intended library accepts neutral mesh streams and caller-managed rendering
 integration. It will provide meshlet/hierarchy cooking, GPU-selected hardware
@@ -25,5 +39,4 @@ Other engines must be able to consume the library without DwarfEngine, its ECS,
 plugin SDK, UI, asset layout or source checkout. DwarfEngine is a planned consumer;
 its integration and plugin lifecycle remain in its own repository.
 
-No code has been pushed or released by the NG0 scaffolding task. Repository
-publication does not by itself establish support for any platform or backend.
+Repository publication does not by itself establish support for any platform or backend.

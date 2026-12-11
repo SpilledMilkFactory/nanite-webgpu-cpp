@@ -1,0 +1,199 @@
+{
+  "dwarfengine_commit": "d7fa1f7cb43426e5fe22ef5afe18f200aeb85ba4",
+  "license": "MIT under owner-authorized extraction; original C++ by Chris Sutton; no TS copied",
+  "sources": [
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryCook.h",
+      "source_sha256": "291203c6b12ffdb945d1afbe6ff16c3052551e575ffdb11db1474f36ff014717",
+      "destination": "include/nanite_webgpu/GeometryCook.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryCook.cpp",
+      "source_sha256": "6bcc38c6924bdd61057c164b248163e22dbb619e17d6b7478319a495166d19ac",
+      "destination": "src/GeometryCook.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/SurfaceValidation.h",
+      "source_sha256": "a2f3207329f97ca7b80da670f07806658c0cdf41f1bf60658b185d10d0e83121",
+      "destination": "include/nanite_webgpu/SurfaceValidation.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/SurfaceValidation.cpp",
+      "source_sha256": "c174dfcdccd90ddb10accfc64f5d8d2abd248631e47483ee1090d0be877861cc",
+      "destination": "src/SurfaceValidation.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GlobalValidation.h",
+      "source_sha256": "d7f584cf61999ed753803e29c6698a9801d7d87f18ed2e5d5d110f445e575567",
+      "destination": "include/nanite_webgpu/GlobalValidation.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GlobalValidation.cpp",
+      "source_sha256": "2a68aa40ad5b7459c1d02f3e8882a680c4f862394bab48933abe9fdf9cd486ff",
+      "destination": "src/GlobalValidation.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/CertifiedInterval.h",
+      "source_sha256": "fa1c03836a15e47588ab41f007b6ef085a5f7b0b40611ba075b466eaa5d5d9de",
+      "destination": "include/nanite_webgpu/CertifiedInterval.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryArtifact.h",
+      "source_sha256": "fb61e1fa80e69c10ab20d12da641937d90ed3f9cdb16e7b16fa981fce0a608fb",
+      "destination": "include/nanite_webgpu/GeometryArtifact.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryArtifact.cpp",
+      "source_sha256": "1ec5bdec518247aaa1db4e832f45ca51f4234f71f61a3d9ab79f1acf3e133024",
+      "destination": "src/GeometryArtifact.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryPages.h",
+      "source_sha256": "d4060d4839580ca3a9d14c0998f2c71b3feb8de48ffa12be644c64db56f9d092",
+      "destination": "include/nanite_webgpu/GeometryPages.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryPages.cpp",
+      "source_sha256": "25b0d8b1ec01f90b7ef793502cf1558810700af4f2b91afbd1e84f336a79f71b",
+      "destination": "src/GeometryPages.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ReferenceSelector.h",
+      "source_sha256": "0e951bb9df2709f95f840cc490aa6a01145a59be5d9ac153eab1dc5976693825",
+      "destination": "include/nanite_webgpu/ReferenceSelector.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ReferenceSelector.cpp",
+      "source_sha256": "c69c7d51fc4f356d113f8cf700d6a695ee9c53974f30f2f90e04c00c802c94f5",
+      "destination": "src/ReferenceSelector.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/math/Math.h",
+      "source_sha256": "421150680c621a55f3d0cbb02072361adbcfc60361f49bb85d62cf0e884ea55f",
+      "destination": "include/nanite_webgpu/Math.h",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "tests/VirtualizedGeometryPagesTests.cpp",
+      "source_sha256": "fb1a83c4b24628d72a32f5482c76258b86b87692d2f8b96ae51282b09bd533d2",
+      "destination": "tests/PagesTests.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "tests/VirtualizedGeometrySelectorTests.cpp",
+      "source_sha256": "9a236997d3e00148445fa70ff956d5879e3178517cd66fbf5d851dccf33ea4e1",
+      "destination": "tests/SelectorTests.cpp",
+      "adaptations": "namespace, neutral values/includes; no numerical algorithm change"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/TransformConventions.h",
+      "source_sha256": "0e8fac8fd24a2f039e96f7aab9f52254588dc0becca0ebec26dcf72e9a3672d4",
+      "destination": "include/nanite_webgpu/TransformConventions.h",
+      "adaptations": "Neutral namespace/math/types; validation tests use caller std::jthread and omit engine cache-IO section (core is memory-only)"
+    },
+    {
+      "source": "tools/virtualized_geometry/qualification/SurfaceValidationTests.cpp",
+      "source_sha256": "9f40d776379bfd5f8bec2f8417a5f87bc7a1a956de93c2554035eb7815e66b2f",
+      "destination": "tests/ValidationTests.cpp",
+      "adaptations": "Neutral namespace/math/types; validation tests use caller std::jthread and omit engine cache-IO section (core is memory-only)"
+    }
+  ],
+  "meshoptimizer_revision": "6daea4695c48338363b08022d2fb15deaef6ac09",
+  "meshoptimizer_files": {
+    "LICENSE.md": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+    "src/allocator.cpp": "0bff407ee165d338026badacce8bd37320372cc687631a2a8054afa7147f1e26",
+    "src/clusterizer.cpp": "3a5a06654243fb99d5bd629b64d48dce046fc355c057b7c7def7af8bfb22a571",
+    "src/indexanalyzer.cpp": "342e0788a62470d8825c845e3dd909361779b7fd949ded01c7a91a249eadce45",
+    "src/indexcodec.cpp": "d4e02267339f90cd4a76fddb007bae98a42e1b4dcb819e31a1c9e273c56c3f48",
+    "src/indexgenerator.cpp": "4a9c596ad5976ee1cc490306660837cff8fde77c63820a0ca4e5538e6b044306",
+    "src/meshoptimizer.h": "c896a6d31dae787202172098e560eeef7780519e5ca085cf1a03e3f07ef0bb8a",
+    "src/overdrawoptimizer.cpp": "a70412562f991133ce52b2833adee9de0a9029dc45312ada1eb5c2452dc4f3ee",
+    "src/partition.cpp": "5458f3ee1b3c5f89ea4b8cf62f8fd9d5429727a28083a8494de4bbcb265f0bbb",
+    "src/quantization.cpp": "8293cf0810796dab81474a8b53bc4e26619f2407e327f7db60b52a5f25b42860",
+    "src/rasterizer.cpp": "10b71ec7e0d865697c52d5d29c38af40a9285c2762570bdd002689e817058fe5",
+    "src/simplifier.cpp": "a92aca2fa4a0e8e1aca91dbdd23b1c92a1ec2ff748a0827ce47cc8fb940477e8",
+    "src/spatialorder.cpp": "7956c61cec9a01eb8b66bc2d7cec293c1373787312dd647e037863cacc51391d",
+    "src/stripifier.cpp": "e653e6be3a9b821016a1f6a90b756b971422f1246ebd03e60b478251a288bfd4",
+    "src/vcacheoptimizer.cpp": "618429ef4db8ab9b16fde4e73dcf425d89452acbf103085478bc8b1761fa6689",
+    "src/vertexcodec.cpp": "ed4008e95146941383e90fd0c6761ef94deb7c5e35d00c01dd9d7383476d2ad6",
+    "src/vertexfilter.cpp": "cfb4063ee9f88a38a442902f155bd4c71adebf2e93e1f65d19474a17e80f69d3",
+    "src/vfetchoptimizer.cpp": "bf0c01c1d8e9bc474fda3882c630b440553e9fd221c96d785ba08e7c0f0221ff"
+  },
+  "adaptations": [
+    "Neutral owning Mesh and typed borrowed MeshView; spans validated before result ownership copy",
+    "Caller stop_token/noexcept polling cancellation replaces engine JobSystem token",
+    "Minimal neutral math preserves original FP expression order",
+    "Bounds check before span indexing replaces vector.at",
+    "Private meshoptimizer namespace/symbol prefix includes allocator storage",
+    "Legacy serialized format, algorithm tags, numerical formulas and ceilings preserved"
+  ],
+  "library_files": {
+    ".gitattributes": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+    ".gitignore": "b8fc4b132521a177e16bc653653ea34f77028d9e68e1c4a9de2d0012ebc09eb9",
+    "CMakeLists.txt": "743ace42f886978f6cefeb7b1c4fdeefefc7d163520ce74ea5e02cb07e700f0c",
+    "LICENSE": "dde2b929e792b4f72be24b71dfacbd95cb50eb1784c33631602d39ddebd35065",
+    "README.md": "03c406de70dc1c3feff3d37a3f7b7619f71223afe913e8386e912175f094b7de",
+    "THIRD_PARTY_NOTICES.md": "5b2614e1066ffd39e511d0e656ac5d0de8ddce3998546a9439bb00b134be03fd",
+    "cmake/nanite_webgpuConfig.cmake.in": "6dc7b7efc31067e3e2ba7d1306b1e19e4a756e98e90cedae95dadcae8bc9f46b",
+    "docs/ARCHITECTURE.md": "93e4f16a2199fdd4644f30c897e30e049e458ee181c09aa7d06aa90421b50757",
+    "docs/CPU_API.md": "4cfc73c09770bad08024ee6de579e467af2beef4630e324c9d544d9fd7fd06fb",
+    "docs/ROADMAP.md": "1c9d8904c666ca9cd022c2d0180877de24efb2357094281887e07574c7717a3b",
+    "include/nanite_webgpu/Cancellation.h": "1af96c4e4bb58136a14c083dae5616492d22a895e123636fcbd1225d17a36c63",
+    "include/nanite_webgpu/CertifiedInterval.h": "a08dfa3740523c20e0a642474ba7c64f8ea75a5f461d94cc0eeb2d71108c10f2",
+    "include/nanite_webgpu/GeometryArtifact.h": "94a4bcead281f661416291a364686886128c7a2aedea7559973dd0d498fd7a71",
+    "include/nanite_webgpu/GeometryCook.h": "09a441c9a4473aa65a337cbc1a9350e1d734115628aa115304b6dc4e7ed2e451",
+    "include/nanite_webgpu/GeometryPages.h": "718bb3642217ef0dc6b03600993ab19aa7a553dde5cc94c79bc3886c49be231f",
+    "include/nanite_webgpu/GlobalValidation.h": "9f9204f92699ca1d990f5d26a127fab2c11f3238adebb9393104ab30e6fb8e19",
+    "include/nanite_webgpu/Math.h": "7a8909f3aa9823c850505ed1b894a851c9a5c06fe7645453d6521191cc153601",
+    "include/nanite_webgpu/Mesh.h": "977914959343ca33a94651e505ddb2c6e56e40cef7c82fba435c951dfae101ef",
+    "include/nanite_webgpu/ReferenceSelector.h": "850b737dcb49d6548dab4d4f3d8dc5a0e79e2ceee0e1ab88af33d557068a1917",
+    "include/nanite_webgpu/SurfaceValidation.h": "6bb41b6ab763dde42372ea593575ccc269e98cd362bee7aa8661c4ce5592db1c",
+    "include/nanite_webgpu/TransformConventions.h": "2f5e4478a534358e42972ae5499af7663441cf2665fdc4cdf91e7f6f25e3766b",
+    "include/nanite_webgpu/Version.h": "cf2ceb792ca099f7721e0148bb5899090e2f5eba410f27b2d2d218e0573216f7",
+    "src/GeometryArtifact.cpp": "b321c59cc1ecfc97dc5bb905f93d1495feb2863da48272962227ff73ff3af8e9",
+    "src/GeometryCook.cpp": "7d796c52a4ba6a3dc62341585b38763fca690fd6189ee017ea2f011b8b00fde8",
+    "src/GeometryPages.cpp": "57cf405f4de926152baf59c0b223744d4b11e0475f404271a1bb1e1480d36a90",
+    "src/GlobalValidation.cpp": "6d566f8686280751e3ce9bf239af38bd8312a2da891e6aa286e7f2fd9159a68f",
+    "src/MeshoptimizerPrivate.h": "e086afa04095ee32a34ecf291ee9e51122bbb865f6d254a01340f826012869c4",
+    "src/ReferenceSelector.cpp": "81bd9885775437a10b0706288958a13758973cf79abde5722a8ac033cb93f7c4",
+    "src/SurfaceValidation.cpp": "96d448abd5b4042c803f1188842c40f1bd641c4ef7d318c8c0a4da8480f8f20a",
+    "tests/ApiTests.cpp": "6f234e7fb48ef9e7520b3acd80ce645e37492e06f8b0d1b7d225759e37f7c378",
+    "tests/CMakeLists.txt": "7151f891f7d5eea7e4bd0443129062927b573cafca7d6d8a99d7a7dd6815dc46",
+    "tests/CliTests.py": "dd182b577bef9f3585e4b7818ce41302c0ba9a9544d56d519af41daca7e541b9",
+    "tests/PagesTests.cpp": "8cfc4886a728b3438d717f8c12e57f31d0cc4501cfb49eafe07ab0611ee6321a",
+    "tests/SelectorTests.cpp": "5d33039bca79161b24d87f7692d97b3a15591641ca58768477a9bcc14106bd40",
+    "tests/ValidationTests.cpp": "fd9b491c70a38e9d9d51bd645e28111478179c5baeebe266f5a183dc4ef55050",
+    "third_party/meshoptimizer/LICENSE.md": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+    "third_party/meshoptimizer/src/allocator.cpp": "0bff407ee165d338026badacce8bd37320372cc687631a2a8054afa7147f1e26",
+    "third_party/meshoptimizer/src/clusterizer.cpp": "3a5a06654243fb99d5bd629b64d48dce046fc355c057b7c7def7af8bfb22a571",
+    "third_party/meshoptimizer/src/indexanalyzer.cpp": "342e0788a62470d8825c845e3dd909361779b7fd949ded01c7a91a249eadce45",
+    "third_party/meshoptimizer/src/indexcodec.cpp": "d4e02267339f90cd4a76fddb007bae98a42e1b4dcb819e31a1c9e273c56c3f48",
+    "third_party/meshoptimizer/src/indexgenerator.cpp": "4a9c596ad5976ee1cc490306660837cff8fde77c63820a0ca4e5538e6b044306",
+    "third_party/meshoptimizer/src/meshoptimizer.h": "c896a6d31dae787202172098e560eeef7780519e5ca085cf1a03e3f07ef0bb8a",
+    "third_party/meshoptimizer/src/overdrawoptimizer.cpp": "a70412562f991133ce52b2833adee9de0a9029dc45312ada1eb5c2452dc4f3ee",
+    "third_party/meshoptimizer/src/partition.cpp": "5458f3ee1b3c5f89ea4b8cf62f8fd9d5429727a28083a8494de4bbcb265f0bbb",
+    "third_party/meshoptimizer/src/quantization.cpp": "8293cf0810796dab81474a8b53bc4e26619f2407e327f7db60b52a5f25b42860",
+    "third_party/meshoptimizer/src/rasterizer.cpp": "10b71ec7e0d865697c52d5d29c38af40a9285c2762570bdd002689e817058fe5",
+    "third_party/meshoptimizer/src/simplifier.cpp": "a92aca2fa4a0e8e1aca91dbdd23b1c92a1ec2ff748a0827ce47cc8fb940477e8",
+    "third_party/meshoptimizer/src/spatialorder.cpp": "7956c61cec9a01eb8b66bc2d7cec293c1373787312dd647e037863cacc51391d",
+    "third_party/meshoptimizer/src/stripifier.cpp": "e653e6be3a9b821016a1f6a90b756b971422f1246ebd03e60b478251a288bfd4",
+    "third_party/meshoptimizer/src/vcacheoptimizer.cpp": "618429ef4db8ab9b16fde4e73dcf425d89452acbf103085478bc8b1761fa6689",
+    "third_party/meshoptimizer/src/vertexcodec.cpp": "ed4008e95146941383e90fd0c6761ef94deb7c5e35d00c01dd9d7383476d2ad6",
+    "third_party/meshoptimizer/src/vertexfilter.cpp": "cfb4063ee9f88a38a442902f155bd4c71adebf2e93e1f65d19474a17e80f69d3",
+    "third_party/meshoptimizer/src/vfetchoptimizer.cpp": "bf0c01c1d8e9bc474fda3882c630b440553e9fd221c96d785ba08e7c0f0221ff",
+    "tools/CpuTool.cpp": "1f6939c519e96840226c12625d20a176282b9cbfc0968689fc9c1bda1c20ced3"
+  }
+}
