@@ -5,7 +5,10 @@ CLI and tests. NG2 is verified within Linux x86_64/GCC15.2 CPU scope after the
 user complete eight-library/three-integration regression, with zero failures/skips
 and matching source/binary identities. The initial include-audit false positive
 was repaired without changing library algorithms or weakening numerical checks.
-GPU/runtime/frontend extraction (NG3+) remains unstarted. The
+NG3 GPU/runtime/frontend extraction is verified within Linux x86_64/GCC15.2 Release
+RTX3080/Vulkan scope after complete user Dawn19/19, wgpu19/19 and integration4/4
+regression, with zero failures/skips and matching source/binary/package identities.
+NG4+ remains unstarted. The
 consumer orchestration roadmap lives in the DwarfEngine repository at
 `docs/systems/virtualized_geometry/NANITE_CPP_AND_VG_PLUGIN_IMPLEMENTATION_ROADMAP.md`.
 This project remains independently buildable and its architecture must not require
@@ -40,3 +43,14 @@ that private development checkout.
 MIT reference inspiration does not imply identical API or full feature parity.
 Record Passed/Failed/Not Run/Unsupported per backend/OS/API/driver/configuration.
 No public feature, portability or performance claim precedes evidence.
+
+## NG3 accepted GPU/runtime extraction
+
+Shared GPU packing/planning/shaders, graphics operations, page scheduling/residency,
+completion retirement and the optional native WebGPU frontend pass complete user
+Dawn19/19, wgpu19/19 and integration4/4 checks. Both installed runtime consumers
+build/render with original sources and the authoring cooker unavailable. Exact
+source/binary/package identities reconcile; existing numerical assertions remain.
+wgpu hybrid requires the tested Depth32Float profile; failed Depth24Plus remains
+rejected. See RUNTIME_API.md for limits. Engine adoption, backend distributions and
+optional plugin integration remain NG4 and later; none has started.

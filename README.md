@@ -4,9 +4,12 @@ An independent MIT C++20 virtualized-geometry library under development, inspire
 by [Scthe/nanite-webgpu](https://github.com/Scthe/nanite-webgpu) and informed by
 the expanded native implementation developed in DwarfEngine.
 
-**Current status: NG2 CPU-library phase verified on Linux x86_64/GCC15.2.
-Full regression suite passes eight library and three integration checks, with
-matching source/binary identities. GPU rendering/runtime extraction is unstarted.**
+**Current status: NG2 CPU extraction is verified within its recorded Linux scope.
+NG3 adds payload/runtime targets, an optional direct WebGPU frontend and standalone
+GPU examples. NG3 is verified within Linux x86_64/GCC15.2 Release RTX3080/Vulkan scope after
+complete user Dawn19/19, wgpu19/19 and integration4/4 checks, with no failures/skips
+and matching source/binary/package identities. Engine adoption, backend distribution
+and optional plugin integration remain later work.**
 
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
@@ -40,3 +43,13 @@ plugin SDK, UI, asset layout or source checkout. DwarfEngine is a planned consum
 its integration and plugin lifecycle remain in its own repository.
 
 Repository publication does not by itself establish support for any platform or backend.
+
+## NG3 GPU/runtime extraction in progress
+
+The optional GPU/runtime implementation and standalone offscreen demo are being
+qualified. See [runtime API and ownership](docs/RUNTIME_API.md) for neutral graphics
+operations, explicit material/coordinate integration, caller-owned submission/IO,
+completion-safe pooling and paged coverage. Dawn and wgpu are explicit separate
+native frontend builds; wgpu hybrid requires the qualified Depth32Float profile.
+No backend binaries or engine-private headers are bundled. NG3 is not signed off;
+full user qualification and later engine/plugin adoption remain separate gates.

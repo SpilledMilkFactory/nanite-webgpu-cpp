@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "phase": "NG3",
+  "status": "Verified Complete within NG3 Linux x86_64/GCC15.2 Release RTX3080/Vulkan extraction scope; wider profiles and production adoption unqualified",
+  "engine_baseline": "fab09aea303b8585b19f1ccaa42e22835099fb48",
+  "library_baseline": "699cb759497aa6bcd7504d436c3c54bfb16ea93a",
+  "license": "MIT by owner extraction authorization; dependency/reference notices retained",
+  "sources": [
+    {
+      "source": "src/GraphicsManager.cpp",
+      "source_sha256": "f6ea52c950bc8c155e74c26dee610a06e85076749e3fbae7efbdc529f1047772"
+    },
+    {
+      "source": "src/math/Math.h",
+      "source_sha256": "421150680c621a55f3d0cbb02072361adbcfc60361f49bb85d62cf0e884ea55f"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/CertifiedInterval.h",
+      "source_sha256": "fa1c03836a15e47588ab41f007b6ef085a5f7b0b40611ba075b466eaa5d5d9de"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryArtifact.cpp",
+      "source_sha256": "1ec5bdec518247aaa1db4e832f45ca51f4234f71f61a3d9ab79f1acf3e133024"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryArtifact.h",
+      "source_sha256": "fb61e1fa80e69c10ab20d12da641937d90ed3f9cdb16e7b16fa981fce0a608fb"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryCook.cpp",
+      "source_sha256": "6bcc38c6924bdd61057c164b248163e22dbb619e17d6b7478319a495166d19ac"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryCook.h",
+      "source_sha256": "291203c6b12ffdb945d1afbe6ff16c3052551e575ffdb11db1474f36ff014717"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryPages.cpp",
+      "source_sha256": "25b0d8b1ec01f90b7ef793502cf1558810700af4f2b91afbd1e84f336a79f71b"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GeometryPages.h",
+      "source_sha256": "d4060d4839580ca3a9d14c0998f2c71b3feb8de48ffa12be644c64db56f9d092"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GlobalValidation.cpp",
+      "source_sha256": "2a68aa40ad5b7459c1d02f3e8882a680c4f862394bab48933abe9fdf9cd486ff"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/GlobalValidation.h",
+      "source_sha256": "d7f584cf61999ed753803e29c6698a9801d7d87f18ed2e5d5d110f445e575567"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/SurfaceValidation.cpp",
+      "source_sha256": "c174dfcdccd90ddb10accfc64f5d8d2abd248631e47483ee1090d0be877861cc"
+    },
+    {
+      "source": "src/model_support/virtualized_geometry/SurfaceValidation.h",
+      "source_sha256": "a2f3207329f97ca7b80da670f07806658c0cdf41f1bf60658b185d10d0e83121"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GeometryInteraction.h",
+      "source_sha256": "c4d7542dd1ee561969bef8d0ac657710ce55b6a157ab5c6dbeaebe163cb781f2"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuDiagnostics.cpp",
+      "source_sha256": "cd420a8cba8c7c9bdeccafff27c15b1fdf36e9b4f08325f6a21ac0f073f3838c"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuDiagnostics.h",
+      "source_sha256": "71b2401848989f77f9e9226fcefa71d4fb4c08c7ccfbc1e98c2428362f38ea89"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuDrivenGeometry.cpp",
+      "source_sha256": "e882edd940e1b7fd886361e63872924d8c21223c5aac3dcb7c472e57a0d2f070"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuDrivenGeometry.h",
+      "source_sha256": "00fa90efcad7b3dab9cb910bee3ff755e0efc01e6fa3e9a4da7abd64cbcfb05d"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuDrivenShaders.h",
+      "source_sha256": "4ebedb8e37c4e7f1d37ce26088bd3bc1229b96c79217bdce415366b739c1921c"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuHierarchy.cpp",
+      "source_sha256": "420a5df924c451446720734727302b4656469135a157ae1ce37d0ec684167d42"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuHierarchy.h",
+      "source_sha256": "23ae8d8dd6cd81f2a66c944deac2a10387887ea2976a4b51145e519acabf238a"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuHybrid.cpp",
+      "source_sha256": "26ce5e5f2ae58cbfc94e2a294c27b9e78a1db71b36a7ed3d19e2492a479c6387"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuHybrid.h",
+      "source_sha256": "0635e5c3a30aef970c270c8d87c6d7d6d9181018a9945e0c59e99b0485911f4f"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuOcclusion.cpp",
+      "source_sha256": "dc78a6c7dc9eefd6aeb4a0024575c82513263160d1d202833c88adb31363e4ac"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuOcclusion.h",
+      "source_sha256": "1e6f407d6a8a27b4e52f625d73450faba9e95ed4a41bef0c94f2daff7c048f38"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageArena.cpp",
+      "source_sha256": "f9b6eb72ac917ca0ba5c1a78219ef5e22595c8601f4c0c31ffec27032c4854a5"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageArena.h",
+      "source_sha256": "2b6e52c3be8cb3db7f72e47b34d86a024977bc886a1736818658d05e701c6d2f"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageRequests.cpp",
+      "source_sha256": "e21d14defb8bcc07e1a342e80c6e989c36cfb3735a8895101c75576b54a3e144"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageRequests.h",
+      "source_sha256": "284a69404759511f9097ec881fddee97d76b3c45dc470c25509cd0ef428a83a3"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageStreamer.cpp",
+      "source_sha256": "68e4ffe385a9eae9f4a021b187e8df63205d1697dcc8e3ee91fe59b2c7082f11"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuPageStreamer.h",
+      "source_sha256": "c12a39d6f4356f055827ba4f6ddebce740eb2b66d2036114217b1a355752c52b"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuRasterPipelines.cpp",
+      "source_sha256": "4543a0142f30877516313ce3a1c04c54f85840842aa709790c42fd555c6f9486"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/GpuRasterPipelines.h",
+      "source_sha256": "2bf88b23bfc04f2fade82110acfa71944869deee86433a8a2c12bc4f033a5f0d"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HardwareGeometry.cpp",
+      "source_sha256": "462607b53e166f99b02c0f70755d4aa784e3061ffb89ec21456ed5816e337273"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HardwareGeometry.h",
+      "source_sha256": "e2b2d9fa568963c924d752e3c127653ce0720439e63efbe99dccc3d3ed5f5aff"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HardwareRuntime.cpp",
+      "source_sha256": "0cc4c8eed91f37d5ce07485e0281aa4af28c43ce0fc8dc3b82b8d3b7ecbe6efc"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HardwareRuntime.h",
+      "source_sha256": "26720ee2f2b39525b3c66a0181e6ad96f8059529bb44cec436318d999d35bb2d"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HybridRasterShaders.h",
+      "source_sha256": "15c02f3236d1105d91bb54dd258b2ad66d5b1bade7e7e799f5360038b2196685"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/HybridVisibility.h",
+      "source_sha256": "f787fae58d7a3abf674dbb5d108c87321f12519df303792fd537073c7fdf0f76"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/OcclusionMath.h",
+      "source_sha256": "638616bff1579e34cc0ac86714ebe9234ab47052a61edc7b1d64a98b09d27f0b"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ProductionGeometryPages.cpp",
+      "source_sha256": "77f649581c00cea8352d35287b8ca792d91a0dc89018a7753e404134fdc08ce6"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ProductionGeometryPages.h",
+      "source_sha256": "7aedb40e76f0dfecad9110e14214b6403935057ac5ebb8964251ccc6dddf7e04"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ReferenceSelector.cpp",
+      "source_sha256": "c69c7d51fc4f356d113f8cf700d6a695ee9c53974f30f2f90e04c00c802c94f5"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/ReferenceSelector.h",
+      "source_sha256": "0e951bb9df2709f95f840cc490aa6a01145a59be5d9ac153eab1dc5976693825"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/StreamingDiagnosticsJson.h",
+      "source_sha256": "fc54b5e931b1fe0d1ecaccccf08e33ecb731dbe141524d3d7d703865f5a9c854"
+    },
+    {
+      "source": "src/rendering/virtualized_geometry/TransformConventions.h",
+      "source_sha256": "0e8fac8fd24a2f039e96f7aab9f52254588dc0becca0ebec26dcf72e9a3672d4"
+    },
+    {
+      "source": "tests/HybridClippedMaterialFixture.h",
+      "source_sha256": "992fa2f847d701e156752a219b8a458bc97ce760998fe1a0a359e287e4a94a9a"
+    },
+    {
+      "source": "tests/HybridMaterialProfile.h",
+      "source_sha256": "c7f81ac929203976797b78abe9dacef9488afc6f26bc33fb3c8df754603df6af"
+    },
+    {
+      "source": "tests/HybridRasterReference.h",
+      "source_sha256": "02cdf0d44bcccd9cb70272f874d9647cb3a39fdae3a83f13251f91c10f1e8b8c"
+    },
+    {
+      "source": "tests/HybridStageProfile.h",
+      "source_sha256": "a3f9fc07c2dde4f4f0555917fcee8e40a7cedf6b6ae97020543bb1121be14518"
+    },
+    {
+      "source": "tests/VirtualizedGeometryHybridGpuTests.cpp",
+      "source_sha256": "1053fc77ea925b9cc555421592ec07514d9b577e20e079bf8fcdf14bc60db2ee"
+    },
+    {
+      "source": "tests/VirtualizedGeometryPagesTests.cpp",
+      "source_sha256": "fb1a83c4b24628d72a32f5482c76258b86b87692d2f8b96ae51282b09bd533d2"
+    },
+    {
+      "source": "tests/VirtualizedGeometrySelectorTests.cpp",
+      "source_sha256": "9a236997d3e00148445fa70ff956d5879e3178517cd66fbf5d851dccf33ea4e1"
+    },
+    {
+      "source": "tools/virtualized_geometry/qualification/SurfaceValidationTests.cpp",
+      "source_sha256": "9f40d776379bfd5f8bec2f8417a5f87bc7a1a956de93c2554035eb7815e66b2f"
+    }
+  ],
+  "files": {
+    ".gitattributes": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b",
+    ".gitignore": "b8fc4b132521a177e16bc653653ea34f77028d9e68e1c4a9de2d0012ebc09eb9",
+    "CMakeLists.txt": "6e87094807db2f7cb6a08d187c4b8a209a7a4dcf806cc28487e0db60f5e0f4b2",
+    "LICENSE": "dde2b929e792b4f72be24b71dfacbd95cb50eb1784c33631602d39ddebd35065",
+    "README.md": "c53f47b289718ef6001314773edc8a37dd4b88f3a995f91250d0aee368798b39",
+    "THIRD_PARTY_NOTICES.md": "e03e1d835a785694706355d57b00d908bc76e6f4bb978ec7629ca07dfb87f2ff",
+    "cmake/nanite_webgpuConfig.cmake.in": "d195a50d2412028d3bf1e05cdabcdc621464d32e8fec1add806d303dd43c6f11",
+    "docs/ARCHITECTURE.md": "aa0824542f09e2dd77173241abd4e8507d529e0108222900e73ee6ef2e252ed4",
+    "docs/CPU_API.md": "4cfc73c09770bad08024ee6de579e467af2beef4630e324c9d544d9fd7fd06fb",
+    "docs/NG2_SOURCE_PROVENANCE.json": "38ed3da42564146ee6970c86e1f9fb57862c10b3b5255ddd1abe94000bd10849",
+    "docs/ROADMAP.md": "1be0ba4691afaab15507f2d7b670122f7a50936f96127e8aaeb3a0462c722301",
+    "docs/RUNTIME_API.md": "9037a703907a1be3ec114959e61aa3c2a103e5543d3015a856c4b3b9664fdbc3",
+    "examples/runtime_demo/GpuContext.h": "5501f381f602a5469f72c79e47842861b1a5b79c3316ae484bb411f02f1d0b9e",
+    "examples/runtime_demo/Main.cpp": "80b44eccc0274d17c737335a16776aacf71db3e2586a830a095497a01911fc87",
+    "examples/runtime_demo/Material.h": "5f07cfa57bfc7a2db095d899d5ef70327ef32dd7637c98d080c674e6c3df7250",
+    "include/nanite_webgpu/Cancellation.h": "1af96c4e4bb58136a14c083dae5616492d22a895e123636fcbd1225d17a36c63",
+    "include/nanite_webgpu/CertifiedInterval.h": "a08dfa3740523c20e0a642474ba7c64f8ea75a5f461d94cc0eeb2d71108c10f2",
+    "include/nanite_webgpu/Completion.h": "e486e1d99d93ac0f97e291fbb297c71dd608d1814c9ac011ed39b3172a159aa4",
+    "include/nanite_webgpu/DecodedGeometryPage.h": "85f87230084ae485ba17d8dad37ad132047b64a6ac13f9c648ce4988054ea00c",
+    "include/nanite_webgpu/GeometryArtifact.h": "94a4bcead281f661416291a364686886128c7a2aedea7559973dd0d498fd7a71",
+    "include/nanite_webgpu/GeometryCook.h": "09a441c9a4473aa65a337cbc1a9350e1d734115628aa115304b6dc4e7ed2e451",
+    "include/nanite_webgpu/GeometryPages.h": "718bb3642217ef0dc6b03600993ab19aa7a553dde5cc94c79bc3886c49be231f",
+    "include/nanite_webgpu/GlobalValidation.h": "9f9204f92699ca1d990f5d26a127fab2c11f3238adebb9393104ab30e6fb8e19",
+    "include/nanite_webgpu/GpuDrivenShaders.h": "4463fd0a033bf84532f3b939abc4d7f7a5c1ab80149e989f7da94f5747376993",
+    "include/nanite_webgpu/GpuFramePlan.h": "cb19885f07be9a661b26cd5441ba4777d97f8cf4ae0a7e3ebd316e5670510b49",
+    "include/nanite_webgpu/GpuHierarchy.h": "21ef4bddf9f9797cc4938f8568866c7f4183540bf2a7cfde9329db27664aa3fa",
+    "include/nanite_webgpu/GpuMetadata.h": "7bd375ab2f9f438761c08315178e0fd9752689584f2c4d2ca681c7f09bc48ca9",
+    "include/nanite_webgpu/GraphicsOperations.h": "c2b5cb86dfb66534b79dd1fe5e47de18ea7cfce6c55cca209773d55d6abda549",
+    "include/nanite_webgpu/HardwarePacking.h": "7a5b6be243c792ce5741b2c8857b03a5e5d7b07a8b011f5b8b8ecf2753492bf9",
+    "include/nanite_webgpu/HybridRasterShaders.h": "a31f9c14cd17ea8763fa6e45d8bf6044617be677920dd9854912bb2eea99ed9a",
+    "include/nanite_webgpu/HybridShaders.h": "6131166999da1b56b56b00cc77c74a6d59203235ba5bbc8c486c1705afcba8f7",
+    "include/nanite_webgpu/HybridVisibility.h": "7920710f5ed42b2dcbc663fbb1b8fca76677d7f51662abe86f2a08fbc2f30238",
+    "include/nanite_webgpu/Math.h": "7a8909f3aa9823c850505ed1b894a851c9a5c06fe7645453d6521191cc153601",
+    "include/nanite_webgpu/MemoryBudget.h": "b7798146688f03d9c0edc3e84957c9dc25a0d64a31f95163930e44ae9a2f6446",
+    "include/nanite_webgpu/Mesh.h": "977914959343ca33a94651e505ddb2c6e56e40cef7c82fba435c951dfae101ef",
+    "include/nanite_webgpu/OcclusionMath.h": "68445d6d0eece98625efc646c6fe0d6599cdce884d09b350ec356dc1e0839cf0",
+    "include/nanite_webgpu/PageArenaPlan.h": "31ccf2e20c4d7b34fbd180b2f0c98bfca8230f77475f44d16076c6be98f3acbf",
+    "include/nanite_webgpu/PageResidency.h": "4891660eb2f7dd15708047a5ff6bc212103f62926851865031330d20236eea75",
+    "include/nanite_webgpu/PageStreaming.h": "9b75345a1945a5dca9e37da3850a08831a58f28673bef845a4306c6a29be6978",
+    "include/nanite_webgpu/ReferenceSelector.h": "850b737dcb49d6548dab4d4f3d8dc5a0e79e2ceee0e1ab88af33d557068a1917",
+    "include/nanite_webgpu/RuntimeIdentity.h": "32030298b05cbe51ea5fad406cca2a84faa7ddbb8d667362e82c6f6ac52ac031",
+    "include/nanite_webgpu/SurfaceValidation.h": "6bb41b6ab763dde42372ea593575ccc269e98cd362bee7aa8661c4ce5592db1c",
+    "include/nanite_webgpu/TransformConventions.h": "2f5e4478a534358e42972ae5499af7663441cf2665fdc4cdf91e7f6f25e3766b",
+    "include/nanite_webgpu/Version.h": "4752624e606eea2d8cf4566bf205efb60773dc7fded3cd730758c26a02bad9f0",
+    "include/nanite_webgpu/webgpu/AllocationScope.h": "bacd03e37311a09f915acaf93080399c138787893d3d33ebb0a595d7e0e20ab1",
+    "include/nanite_webgpu/webgpu/Backend.h": "bd984c8b9e13f89cb132c49819f3fd9660f464b63d0a280b2716a3d8aa48e5bd",
+    "include/nanite_webgpu/webgpu/Completion.h": "62994c869fb6768c12b2b8ae604ba37884652b2f685222c977c0714b03436fa2",
+    "include/nanite_webgpu/webgpu/GpuDiagnostics.h": "70e94f1dea802889dc08cc6d41ee88df00a3aaa97f36b352eb4bd522456e9611",
+    "include/nanite_webgpu/webgpu/GpuDrivenGeometry.h": "84030d571074e5a4330cc3daed03fdfb10c43d715e064a66f070c52e7d155154",
+    "include/nanite_webgpu/webgpu/GpuFramePool.h": "80653751120444a54df8d9c134d5fcba1ed3441646501e83e879f5662ea5f192",
+    "include/nanite_webgpu/webgpu/GpuHybrid.h": "fc082123195153d91f84ccccfff53bb4355f9f5f2d125a4b200c419dd259a6ab",
+    "include/nanite_webgpu/webgpu/GpuOcclusion.h": "c84e4d5499216fb3664a162be7608ae631c98b5de6ed68adf700f513635de1e8",
+    "include/nanite_webgpu/webgpu/GpuPageArena.h": "d1d2381089c8da994364f32f963fc7bc3c9de9cabe4b3a44c7dcf7ce33f3a6fa",
+    "include/nanite_webgpu/webgpu/GpuPageRequests.h": "640337cb6e2649e786b8ec851f76690937a3c930c6e77e246de08a0e2c38272d",
+    "include/nanite_webgpu/webgpu/GpuRasterPipelines.h": "1b56ffb110e48518d76e950b4e6a1e6c2e7c9b35ca0278a0c7cad3f30a4b54ea",
+    "include/nanite_webgpu/webgpu/HardwareGeometry.h": "6548f66dd1367dd35bc3f1bd685ce6a7e3024778e8292905dbeb906b01df903a",
+    "include/nanite_webgpu/webgpu/Limits.h": "3eac174ab8f42d6cab7d3cf01028a7eb44a0f3b764781cf1b8838a540028aa45",
+    "licenses/Scthe-MIT.txt": "0cb1aa5471235ed99c2b674e65202481b878310af366fda92ee1fec0f394cd6d",
+    "src/Completion.cpp": "7049504021a56bfd1a27861a8db97eb8701d92e1b93e7442e82b3832d74ebdcf",
+    "src/GeometryArtifact.cpp": "b321c59cc1ecfc97dc5bb905f93d1495feb2863da48272962227ff73ff3af8e9",
+    "src/GeometryCook.cpp": "8dda350e297f18db24ab453b3d20a3bfecf2157883ef7bdb4fb6f78cca5c4bd3",
+    "src/GeometryPages.cpp": "57cf405f4de926152baf59c0b223744d4b11e0475f404271a1bb1e1480d36a90",
+    "src/GeometryStructural.h": "e6cd07277e313ac39a5e0744bf80cc41ff9e2f40df0354f693fb07d0358f6df0",
+    "src/GeometryValidation.cpp": "ebe2b47e5a68db64c6d18d2593348883561a22f070e058098babf9b2abfd8310",
+    "src/GlobalValidation.cpp": "6d566f8686280751e3ce9bf239af38bd8312a2da891e6aa286e7f2fd9159a68f",
+    "src/GpuFramePlan.cpp": "2ad6a28886a60d745df240b1a0dadaa71331d54dd5259a2cf8dd7d4163f20b2f",
+    "src/GpuHierarchy.cpp": "cb0d3b12e006eab2b669b65246ccc1746b13f5b9d45494928feb0367ddf55885",
+    "src/GpuMetadata.cpp": "984e687bb0c2b6ea85198cd1505e48b7d14282b6b92ea716181a1972e540739e",
+    "src/GraphicsOperations.cpp": "4b213d96b9ff76d9632621bea7f0634b7961a691ee3480b69d9f7cee76a122d0",
+    "src/HardwarePacking.cpp": "3c666bab5b79a4960ea22e006ccf9cb0cf4838a0e363d5197e9e08acd38f58de",
+    "src/HybridShaders.cpp": "514b4cd6bddd85d3ba9eb7d56d7386e40b595ed0024f408ab0c7aacc2b274c1c",
+    "src/MeshoptimizerPrivate.h": "e086afa04095ee32a34ecf291ee9e51122bbb865f6d254a01340f826012869c4",
+    "src/PageArenaPlan.cpp": "17477a2c4e2bbea2a79929e46278d089fbd4d44ee45e70a98f8cbc497cf83d3e",
+    "src/PageResidency.cpp": "86f26a2599d42e3e2b3f16589fe2686d3214920929fc50ae948ef5fba3841167",
+    "src/PageStreaming.cpp": "4de2263167c3d704fb2b32fea4118dcee9d0609149fe9bfabdd3c6d11f132b09",
+    "src/ReferenceSelector.cpp": "81bd9885775437a10b0706288958a13758973cf79abde5722a8ac033cb93f7c4",
+    "src/SurfaceValidation.cpp": "96d448abd5b4042c803f1188842c40f1bd641c4ef7d318c8c0a4da8480f8f20a",
+    "src/webgpu/GpuDiagnostics.cpp": "40e8f0bf012688252a28aeb99d5ffb1654bf6f66589d0574bdbd528537435ede",
+    "src/webgpu/GpuDrivenGeometry.cpp": "bc06ef8038f8a5dcb88738e12bb903e74b8ee95d0647696bc2f9abda9777f015",
+    "src/webgpu/GpuFramePool.cpp": "87d60002d910102b74c04eae3ffe87c339a0bb3087202031acaa9d4c399e0638",
+    "src/webgpu/GpuHybrid.cpp": "3dcee8e25c2bbda42cf638af693e1b2c3d0db92bd5cf5c42d284ca144af04427",
+    "src/webgpu/GpuOcclusion.cpp": "1a556aa3e88e399761742bbcaa3797b10cbd5cdf36912b733d8d7c0219de8ccc",
+    "src/webgpu/GpuPageArena.cpp": "079c51f5ce233869eeff7f2e4e28fa39463646599d721976ad40a53cae60dbc2",
+    "src/webgpu/GpuPageRequests.cpp": "a75fb589f8cec655982e51e00f5116fe928388850dcfe208acc1236767a4c396",
+    "src/webgpu/GpuRasterPipelines.cpp": "e52804bbf95e109a7d7b471a037d32910a1e80596496e48bc28aa576a21e9d14",
+    "src/webgpu/HardwareGeometry.cpp": "514d47669cf5593ab0b56d4be612422d1bf1051241675b727462f17679cf077d",
+    "tests/ApiTests.cpp": "6f234e7fb48ef9e7520b3acd80ce645e37492e06f8b0d1b7d225759e37f7c378",
+    "tests/CMakeLists.txt": "38fae972d5aabcd37f6b114321c6d0ecb70f197d7dca51622d90a3d7260d9eb5",
+    "tests/CliTests.py": "dd182b577bef9f3585e4b7818ce41302c0ba9a9544d56d519af41daca7e541b9",
+    "tests/HybridClippedMaterialFixture.h": "d64b20c2703d9ca05251efda0fb9cea98bbfca84e51c5f56e8f9c08bdf30f3b7",
+    "tests/HybridGpuTests.cpp": "18b1836580483df6259bbb96a693e43d1928c149df54d0bda4a5682a47ea6bae",
+    "tests/HybridMaterialProfile.h": "5f9347079116e68a501e7d9fcfef25dda71e34819e108125e099a97800d9d6b6",
+    "tests/HybridRasterReference.h": "02cdf0d44bcccd9cb70272f874d9647cb3a39fdae3a83f13251f91c10f1e8b8c",
+    "tests/HybridStageProfile.h": "4962c199b5c3da41b5fbb04abfa81dc44e38e28b3bfd027dd04a4ef4485a2858",
+    "tests/LegacyMaterial.h": "6ff854a4fe016b055df0a4cfbb899d1e0da6fc5c43e5147cec6ede29c98237c9",
+    "tests/LegacyMaterialAdapter.h": "70e8833e36c3e7f6f3e94578f5826fcc041459e253f10a1ea941fa5097e33a62",
+    "tests/PagesTests.cpp": "8cfc4886a728b3438d717f8c12e57f31d0cc4501cfb49eafe07ab0611ee6321a",
+    "tests/RuntimeFixture.h": "1e149b541be27b2c9d1e5bea0f7444ed452fa7f76030471bf422c6a16d992f68",
+    "tests/RuntimeTests.cpp": "8dfa0819f45bf14fb592850581a3f52044c38681ef1631617386ebcea99cb36c",
+    "tests/SelectorTests.cpp": "5d33039bca79161b24d87f7692d97b3a15591641ca58768477a9bcc14106bd40",
+    "tests/ValidationTests.cpp": "fd9b491c70a38e9d9d51bd645e28111478179c5baeebe266f5a183dc4ef55050",
+    "third_party/meshoptimizer/LICENSE.md": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+    "third_party/meshoptimizer/src/allocator.cpp": "0bff407ee165d338026badacce8bd37320372cc687631a2a8054afa7147f1e26",
+    "third_party/meshoptimizer/src/clusterizer.cpp": "3a5a06654243fb99d5bd629b64d48dce046fc355c057b7c7def7af8bfb22a571",
+    "third_party/meshoptimizer/src/indexanalyzer.cpp": "342e0788a62470d8825c845e3dd909361779b7fd949ded01c7a91a249eadce45",
+    "third_party/meshoptimizer/src/indexcodec.cpp": "d4e02267339f90cd4a76fddb007bae98a42e1b4dcb819e31a1c9e273c56c3f48",
+    "third_party/meshoptimizer/src/indexgenerator.cpp": "4a9c596ad5976ee1cc490306660837cff8fde77c63820a0ca4e5538e6b044306",
+    "third_party/meshoptimizer/src/meshoptimizer.h": "c896a6d31dae787202172098e560eeef7780519e5ca085cf1a03e3f07ef0bb8a",
+    "third_party/meshoptimizer/src/overdrawoptimizer.cpp": "a70412562f991133ce52b2833adee9de0a9029dc45312ada1eb5c2452dc4f3ee",
+    "third_party/meshoptimizer/src/partition.cpp": "5458f3ee1b3c5f89ea4b8cf62f8fd9d5429727a28083a8494de4bbcb265f0bbb",
+    "third_party/meshoptimizer/src/quantization.cpp": "8293cf0810796dab81474a8b53bc4e26619f2407e327f7db60b52a5f25b42860",
+    "third_party/meshoptimizer/src/rasterizer.cpp": "10b71ec7e0d865697c52d5d29c38af40a9285c2762570bdd002689e817058fe5",
+    "third_party/meshoptimizer/src/simplifier.cpp": "a92aca2fa4a0e8e1aca91dbdd23b1c92a1ec2ff748a0827ce47cc8fb940477e8",
+    "third_party/meshoptimizer/src/spatialorder.cpp": "7956c61cec9a01eb8b66bc2d7cec293c1373787312dd647e037863cacc51391d",
+    "third_party/meshoptimizer/src/stripifier.cpp": "e653e6be3a9b821016a1f6a90b756b971422f1246ebd03e60b478251a288bfd4",
+    "third_party/meshoptimizer/src/vcacheoptimizer.cpp": "618429ef4db8ab9b16fde4e73dcf425d89452acbf103085478bc8b1761fa6689",
+    "third_party/meshoptimizer/src/vertexcodec.cpp": "ed4008e95146941383e90fd0c6761ef94deb7c5e35d00c01dd9d7383476d2ad6",
+    "third_party/meshoptimizer/src/vertexfilter.cpp": "cfb4063ee9f88a38a442902f155bd4c71adebf2e93e1f65d19474a17e80f69d3",
+    "third_party/meshoptimizer/src/vfetchoptimizer.cpp": "bf0c01c1d8e9bc474fda3882c630b440553e9fd221c96d785ba08e7c0f0221ff",
+    "tools/CpuTool.cpp": "1f6939c519e96840226c12625d20a176282b9cbfc0968689fc9c1bda1c20ced3"
+  },
+  "adaptations": [
+    "Neutral C++ values, signed axis basis with identity default, caller-owned resource/IO/submit/completion policy",
+    "Shared hierarchy/metadata/frame/page packing and GPU selection operations; no CPU current-frame oracle",
+    "Runtime payload/codec/validation separated from cooker and meshlet builder/partitioner; original algorithm helpers shared, not changed",
+    "Same WGSL selection/hybrid clipping algorithms and layouts; native-u64 exact packing variant from NG1",
+    "Explicit consumer material module; frozen old PBR body/parser only in test adapters, never in production library",
+    "Completion-safe eight-slot/64MiB frame pool, weak page-slot leases and bounded cancellable scheduling",
+    "wgpu Internal error filter unsupported; validation/OOM scopes retained, uncaptured/device failures remain consumer obligations",
+    "wgpu Vulkan Depth24Plus one-ULP mixed ordering failed; hybrid rejects it, Depth32Float candidate passes unchanged exact assertions",
+    "Existing NG2 manifest is historical frozen qualification; this manifest describes expanded sources"
+  ],
+  "acceptance_evidence": {
+    "consumer_repository": "DwarfEngine",
+    "run": "docs/evidence/nanite-vg/ng3/full-regression/20261211T191924570160Z",
+    "dawn_passed": 19,
+    "wgpu_passed": 19,
+    "integration_passed": 4,
+    "failures": 0,
+    "skips": 0,
+    "inventory_discrepancies": 0,
+    "source_binary_package_identities_match": true,
+    "documentation_only_closeout": true
+  }
+}

@@ -1,6 +1,7 @@
-# Architecture and API sketches — NG0 design with NG2 CPU implementation
+# Architecture and API sketches — NG3 candidate
 
-NG2 implements the CPU target and CLI; see [actual CPU API](CPU_API.md).
+NG2 implements the CPU target and CLI; NG3 adds payload/runtime/frontend targets.
+See the [actual CPU API](CPU_API.md) and [runtime API](RUNTIME_API.md).
 The remaining runtime/frontend signatures below are illustrative design, not ABI
 commitments. One algorithm implementation serves direct WebGPU users and validated
 engine graphics adapters. No DwarfEngine headers/types belong in these interfaces.
@@ -9,14 +10,15 @@ engine graphics adapters. No DwarfEngine headers/types belong in these interface
 
 | Proposed installed target | Responsibility | Required dependencies |
 | --- | --- | --- |
+| nanite_webgpu::payload | Validated payload/page codecs, structural/surface validation and reference selection | C++20, private codec subset; no cooker/partitioner |
 | nanite_webgpu::cpu | Mesh views, validation, clustering/hierarchy, conservative errors, reference selector, payload/page codecs | C++20; privately pinned meshoptimizer for cooking |
 | nanite_webgpu::runtime | Shared GPU programs/plans, frame and residency state, optional occlusion/hybrid | Neutral graphics/execution interfaces; no native backend forced on consumers |
 | nanite_webgpu::webgpu | Direct native adapter with caller-owned device/queue/encoders | One selected matched WebGPU backend/header set |
 | Optional example/tool targets | CLI, standalone window, loaders and material demonstration | Explicit optional dependencies, never transitive core requirements |
 
-NG2 exports only the actual `nanite_webgpu::cpu` target. Runtime/frontend targets
-and the runtime-only/cooker split remain NG3 work. A
-runtime-only consumer must not need the cooker/partitioner at runtime. Installation
+NG2 originally exported only `nanite_webgpu::cpu`. NG3 now splits runtime payload
+validation/codecs from cooking and exports payload/runtime/cpu plus the optional
+frontend. The runtime-only consumer does not link the cooker/partitioner. Installation
 exports headers/CMake targets/notices; it does not fetch a backend on import.
 
 ## CPU boundary

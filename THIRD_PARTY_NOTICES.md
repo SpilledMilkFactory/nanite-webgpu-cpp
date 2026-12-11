@@ -28,3 +28,18 @@ New examples use procedural or separately documented redistributable fixtures.
 The code license does not grant permission to redistribute third-party art.
 METIS and browser WASM preprocessors are not compulsory dependencies: current
 native cooking uses meshoptimizer's native partitioning and validation.
+
+## NG3 GPU/runtime extraction
+
+NG3 extracts the owner's native GPU packing, selection/emission, page-slot,
+occlusion, hybrid shader/encoding and procedural qualification code from DwarfEngine
+`fab09aea303b8585b19f1ccaa42e22835099fb48`. Adaptations introduce neutral views,
+explicit coordinate/material/graphics/completion interfaces and the NG1-qualified
+native-u64 shader spelling. `docs/NG3_SOURCE_PROVENANCE.json` records the exact
+source and destination hashes. No new upstream TypeScript/shader files or art are
+copied directly; the native implementation's reference lineage remains acknowledged.
+The reference author's full MIT notice is also retained in `licenses/Scthe-MIT.txt`.
+
+Dawn and wgpu-native headers/libraries are explicitly supplied external dependencies,
+not bundled source/binaries. Their license closures belong with any later binary
+redistribution. NG3 does not publish or replace a backend release.
